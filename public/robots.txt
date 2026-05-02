@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+Disallow: /admin
+Disallow: /admin/
+Disallow: /commander
+Disallow: /panier
+Disallow: /mes-commandes
+Disallow: /profil
+Disallow: /connexion
+Disallow: /inscription
+
+Sitemap: http://localhost/sitemap.xml
